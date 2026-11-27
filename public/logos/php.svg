@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="PHP">
+  <ellipse cx="64" cy="64" rx="60" ry="34" fill="#777BB3"/>
+  <ellipse cx="64" cy="64" rx="56" ry="30" fill="none" stroke="#AEB2D5" stroke-width="2" opacity="0.45"/>
+  <text
+    x="64"
+    y="72"
+    text-anchor="middle"
+    font-family="Segoe UI, Arial, sans-serif"
+    font-weight="800"
+    font-style="italic"
+    font-size="34"
+    letter-spacing="1"
+    fill="#FFFFFF"
+  >php</text>
+</svg>

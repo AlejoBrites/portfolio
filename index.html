@@ -1,409 +1,45 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="/logos/icon.svg" type="image/x-icon">
-    <title>Portfolio Alejo Brites</title>
-  </head>
-  <body>
-    <header>
 
-      <nav class="nav">
-         <div class="nav-container">
-            <a class="logo">AB</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d16" />
 
-            <!-- Botón hamburguesa -->
-            <div class="hamburger" id="hamburger">
-              <span class="bar"></span>
-              <span class="bar"></span>
-              <span class="bar"></span>
-            </div>
+  <title>Alejo Brites | Software Developer &amp; Full Stack Developer</title>
+  <meta name="description"
+    content="Portfolio profesional de Alejo Brites, Software Developer y Full Stack Developer estudiante de Licenciatura en Sistemas. Desarrollo con Java, Spring Boot, React, MySQL y MongoDB." />
+  <meta name="author" content="Alejo Gastón Brites" />
+  <meta name="keywords"
+    content="Alejo Brites, Software Developer, Full Stack Developer, Backend Developer, Java, Spring Boot, React, JavaScript, MySQL, MongoDB, Licenciatura en Sistemas" />
 
-            <div class="nav-menu" id="nav-menu">
-              <a href="#inicio" class="nav-link">Inicio</a>
-              <a href="#sobre-mi" class="nav-link">Sobre mi</a>
-              <a href="#certificaciones" class="nav-link">Certificaciones</a>
-              <a href="#habilidades" class="nav-link">Habilidades</a>
-              <a href="#proyectos" class="nav-link">Proyectos</a>
-              <a href="#contacto" class="nav-link">Contacto</a>
-            </div>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="Alejo Brites | Software Developer &amp; Full Stack Developer" />
+  <meta property="og:description"
+    content="Estudiante de Licenciatura en Sistemas enfocado en desarrollo de software con Java, Spring Boot y React." />
+  <meta property="og:image" content="/imgs/profile-photo.jpg" />
 
-          </div>
-      </nav>
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alejo Brites | Software Developer &amp; Full Stack Developer" />
+  <meta name="twitter:description" content="Portfolio de proyectos, stack tecnológico y formación de Alejo Brites." />
+  <meta name="twitter:image" content="/imgs/profile-photo.jpg" />
 
-      
+  <link rel="icon" type="image/svg+xml" href="/logos/icon.svg" />
 
-    </header>
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
 
-    <main>
-      <section id="inicio" class="inicio">
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
 
-         <div class="hero">
-                <div class="hero-content">
-                    <h1 class="hero-title">Hola! Soy Alejo Brites 🧑‍💻</h1>
-                    <h2 class="hero-subtitle">Desarrollador <strong>Full-Stack</strong> Junior</h2>
-                    <h3 class="hero-description">Estudiante de Licenciatura en Sistemas</h3>
-                </div>
-            </div>
-
-      </section>
-
-      <section id="sobre-mi" class="sobre-mi">
-          <div class="sobre-mi-container">
-              <div class="sobre-mi-content">
-                  <h2 class="sobre-mi-title">Sobre mí</h2>
-                  <div class="sobre-mi-text">
-                      <p>Soy estudiante de la carrera de <strong>Licenciatura en Sistemas</strong>, apasionado por el <strong>Desarrollo software</strong> en busca de facilitar acciones de nuestra vida cotidiana. Soy una persona <strong>proactiva, adaptable y responsable </strong> en cada paso que doy .</p>
-                      
-                      <p>Mediante mi formación académica y práctica, adquirí habilidades con <strong>lenguajes y tecnologías</strong> gracias a <strong>proyectos reales</strong>. Lo cual me ha permitido desarrollar mi trabajo colaboritivo de manera eficaz.</p>
-                      
-                      <p>Mi objetivo es crecer profesionalmente aportando  <strong>soluciones innovadoras</strong> a un equipo, ofreciendo mi <strong>compromiso y creatividad</strong> en este mundo tan hermoso.</p>
-                  </div>
-              </div>
-              
-              <div class="sobre-mi-visual">
-                  <div class="profile-image">
-                      <img src="/imgs/profile-photo.jpg" alt="Foto del developer Alejo Gaston Brites" />
-                  </div>
-                  <button class="cv-download-btn">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                          <path d="M12 16l-4-4h3V4h2v8h3l-4 4z" fill="currentColor"/>
-                          <path d="M20 18H4v-2h16v2z" fill="currentColor"/>
-                      </svg>
-                      Descargar CV
-                  </button>
-              </div>
-          </div>
-      </section>
-
-      <section id="certificaciones" class="certificaciones">
-          <h2 class="certificaciones-title">Mis Certificaciones</h2>
-          
-          <div class="certificaciones-carousel">
-              <button class="certificado-nav carousel-prev" aria-label="Certificado anterior">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                      <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-              </button>
-              
-              <div class="certificados-container">
-                  <div class="certificados-wrapper">
-                    
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-React.JS-Developer-EducaciónIT.webp" alt="Certificado React.JS Developer - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>React.JS Developer</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84305" data-cert-name="Certificado JavaScript">Ver Certificado</button>
-                          </div>
-                      </div>
-
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-Javascript-Desarrollador-Avanzado-EducaciónIT.webp" alt="Certificado Javascript desde cero - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>Javascript Desarrollador Avanzado</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84302" data-cert-name="Certificado JavaScript">Ver Certificado</button>
-                          </div>
-                      </div>
-
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-Introducción-a-MongoDB-EducaciónIT.webp" alt="Certificado Introducción a MongoDB - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>MongoDB</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84306" data-cert-name="Certificado MongoDB">Ver Certificado</button>
-                          </div>
-                      </div>
-
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-Javascript-desde-cero-EducaciónIT.webp" alt="Certificado Javascript desde cero - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>Javascript desde cero</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84298" data-cert-name="Certificado JavaScript">Ver Certificado</button>
-                          </div>
-                      </div>
-                      
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-Git_-Desarrollo-Colaborativo-EducaciónIT.webp" alt="Certificado Git Desarrollo Colaborativo - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>Git: Desarrollo Colaborativo</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84301" data-cert-name="Certificado Git">Ver Certificado</button>
-                          </div>
-                      </div>
-                      
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-Maquetador-Web-Avanzado-EducaciónIT.webp" alt="Certificado Maquetador Web Avanzado - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>Maquetador Web Avanzado</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84300" data-cert-name="Certificado Maquetador Web">Ver Certificado</button>
-                          </div>
-                      </div>
-                      
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-Programación-orientada-a-objetos-con-IA-EducaciónIT.webp" alt="Certificado Programación orientada a objetos con IA - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>Programación orientada a objetos con IA</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84299" data-cert-name="Certificado POO con IA">Ver Certificado</button>
-                          </div>
-                      </div>
-                      
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/CertificadoGitHub.webp" alt="Certificado GitHub" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>GitHub Fundamentals</h3>
-                              <p class="certificado-institucion">Udemy</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.udemy.com/certificate/UC-bff6dadf-d21e-49fa-8bd4-0397badb9298/" data-cert-name="Certificado GitHub">Ver Certificado</button>
-                          </div>
-                      </div>
-
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-Desarrollo-Web-con-HTML-EducaciónIT.webp" alt="Certificado Desarrollo Web con HTML - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>Desarrollo Web con HTML</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84297" data-cert-name="Certificado HTML">Ver Certificado</button>
-                          </div>
-                      </div>
-
-                      <div class="certificado-card">
-                          <div class="certificado-imagen">
-                              <img src="/certificaciones/Certificado-IA-para-programadores-EducaciónIT.webp" alt="Certificado Desarrollo Web con HTML - EducaciónIT" loading="lazy">
-                          </div>
-                          <div class="certificado-info">
-                              <h3>IA para Programadores</h3>
-                              <p class="certificado-institucion">EducaciónIT</p>
-                              <button class="ver-certificado-btn" data-cert-url="https://www.educacionit.com/perfil/alejo-brites-1060980/certificado/84297" data-cert-name="Certificado HTML">Ver Certificado</button>
-                          </div>
-                      </div>
-                      
-                  </div>
-              </div>
-              
-              <button class="certificado-nav carousel-next" aria-label="Certificado siguiente">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                      <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-              </button>
-          </div>
-          
-      </section>
-
-
-      <section id="habilidades" class="habilidades">
-        <h2 class="habilidades-title">Mis Habilidades</h2>
-        
-        <div class="habilidades-container">
-          <!-- Backend Pills -->
-          <div class="categoria-habilidades">
-            <h3 class="categoria-title">Backend</h3>
-            <div class="pills-container">
-              <span class="skill-pill backend-pill"><img src="/logos/java.webp" alt="Logo Java">Java</span>
-              <span class="skill-pill backend-pill"><img src="/logos/spring-boot.svg" alt="Logo Spring Boot">Spring Boot</span>
-              <span class="skill-pill backend-pill"><img src="/logos/spring-security.svg" alt="Logo Spring Security">Spring Security</span>
-              <span class="skill-pill backend-pill"><img src="/logos/hibernate.webp" alt="Logo Hibernate">Hibernate</span>
-              <span class="skill-pill backend-pill"><img src="/logos/spring-data.svg" alt="Logo Spring Data JPA">Spring Data JPA</span>
-              <span class="skill-pill backend-pill"><img src="/logos/c.svg" alt="Logo C">C</span>
-            </div>
-          </div>
-
-          <!-- Frontend Pills -->
-          <div class="categoria-habilidades">
-            <h3 class="categoria-title">Frontend</h3>
-            <div class="pills-container">
-              <span class="skill-pill frontend-pill"><img src="/logos/html.webp" alt="Logo HTML5">HTML5</span>
-              <span class="skill-pill frontend-pill"><img src="/logos/css.webp" alt="Logo CSS3">CSS3</span>
-              <span class="skill-pill frontend-pill"><img src="/logos/javascript.webp" alt="Logo JavaScript">JavaScript</span>
-              <span class="skill-pill frontend-pill"><img src="/logos/react.svg" alt="Logo React">React</span>
-            </div>
-          </div>
-
-          <!-- Herramientas Pills -->
-          <div class="categoria-habilidades">
-            <h3 class="categoria-title">Herramientas</h3>
-            <div class="pills-container">
-              <span class="skill-pill tools-pill"><img src="/logos/git.webp" alt="Logo Git">Git</span>
-              <span class="skill-pill tools-pill"><img src="/logos/git-hub.webp" alt="Logo GitHub">GitHub</span>
-              <span class="skill-pill tools-pill"><img src="/logos/postman.webp" alt="Logo Postman">Postman</span>
-              <span class="skill-pill tools-pill"><img src="/logos/trello.webp" alt="Logo Trello">Trello</span>
-              <span class="skill-pill tools-pill"><img src="/logos/figma.webp" alt="Logo Figma">Figma</span>
-            </div>
-          </div>
-
-          <!-- Bases de Datos Pills -->
-          <div class="categoria-habilidades">
-            <h3 class="categoria-title">Bases de Datos</h3>
-            <div class="pills-container">
-              <span class="skill-pill database-pill"><img src="/logos/mysql.webp" alt="Logo MySQL">MySQL</span>
-              <span class="skill-pill database-pill"><img src="/logos/mongodb.webp" alt="Logo MongoDB">MongoDB</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    
-
-       <!-- Sección Proyectos -->
-      <section id="proyectos" class="proyectos">
-        <h2 class="proyectos-title">Mis Proyectos</h2>
-        
-        <div class="proyectos-grid">
-          
-          <!-- Proyecto 1: Hastock -->
-          <article class="proyecto-card">
-            <div class="proyecto-imagen-container">
-              <img src="/imgs/proyectos/proyecto-hastock.webp" alt="Proyecto Hastock - Sistema de Gestión de Stock" class="proyecto-img">
-            </div>
-            
-            <div class="proyecto-content">
-              <h3 class="proyecto-name">Hastock</h3>
-              <p class="proyecto-desc">
-                Sistema completo de gestión de stock e inventario desarrollado como proyecto colaborativo, realizado para el trabajo práctico cuatrimestral de la materia Orientación a Objetos II. Incluye autenticación, gestión de usuarios, control de inventario y dashboard administrativo.
-              </p>
-              
-              <div class="proyecto-stack">
-                <span class="skill-pill backend-pill">Spring Boot</span>
-                <span class="skill-pill backend-pill">Spring Security</span>
-                <span class="skill-pill backend-pill">Java</span>
-                <span class="skill-pill backend-pill">Spring Data JPA</span>
-              </div>
-              
-              <a href="https://github.com/leandroblandi/grupo-21-OO2-2024" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                class="proyecto-btn">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                </svg>
-                Ver Repositorio
-              </a>
-            </div>
-          </article>
-
-          <!-- Proyecto 2: Ukolyy -->
-          <article class="proyecto-card">
-            <div class="proyecto-imagen-container">
-              <img src="/imgs/proyectos/ukoly.webp" alt="Proyecto Ukolyy - Lista de Tareas" class="proyecto-img">
-            </div>
-            
-            <div class="proyecto-content">
-              <h3 class="proyecto-name">Ukoly</h3>
-              <p class="proyecto-desc">
-                Aplicación web interactiva para gestionar tareas diarias. Permite crear, editar, marcar como completadas y eliminar tareas con una interfaz moderna y responsive. Incluye persistencia de datos local y animaciones suaves para una mejor experiencia de usuario.
-              </p>
-              
-              <div class="proyecto-stack">
-                <span class="skill-pill frontend-pill">HTML5</span>
-                <span class="skill-pill frontend-pill">CSS3</span>
-                <span class="skill-pill frontend-pill">JavaScript</span>
-                <span class="skill-pill frontend-pill">Tailwind CSS</span>
-              </div>
-              
-              <div class="proyecto-buttons">
-                <a href="https://ukolyy.netlify.app/" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  class="proyecto-btn proyecto-btn-demo">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                  Ver Demo
-                </a>
-                <a href="https://github.com/AlejoBrites/lista-de-tareas" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  class="proyecto-btn">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                  </svg>
-                  Ver Repositorio
-                </a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </section>
-    
-  </main>
-      <!-- Sección Contacto -->
-      <section id="contacto" class="contacto">
-        <h2 class="contacto-title">Contacto</h2>
-        
-        <div class="contacto-container">
-          <div class="contacto-info">
-            <h3>¡Hablemos!</h3>
-            <p>¿Tenes un proyecto en mente? Me encantaría escuchar de vos y ver cómo podemos trabajar juntos.</p>
-            
-             <div class="contacto-detalles">
-              <div class="info-item">
-                <img src="/logos/gmail.webp" alt="Icono de Gmail" class="info-icon-img">
-                <span>alejobrites456@gmail.com</span>
-              </div>
-              
-              <div class="info-item">
-                <img src="/logos/linkedin.webp" alt="Icono de LinkedIn" class="info-icon-img">
-                <a href="https://www.linkedin.com/in/alejobrites/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              </div>
-              
-              <div class="info-item">
-                <img src="/logos/git-hub.webp" alt="Icono de GitHub" class="info-icon-img">
-                <a href="https://github.com/AlejoBrites" target="_blank" rel="noopener noreferrer">GitHub</a>
-              </div>
-            </div>
-          </div>
-          
- 
-          <form name="contacto" method="POST" action="https://formsubmit.co/alejobrites456@gmail.com" class="contacto-form">
-
-            <div class="form-group">
-              <label for="nombre">Nombre</label>
-              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
-            </div>
-            
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
-            </div>
-            
-            <div class="form-group">
-              <label for="mensaje">Mensaje</label>
-              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
-            </div>
-            
-            <button type="submit" class="submit-btn">
-              <span class="btn-text">Enviar Mensaje</span>
-              <span class="btn-icon">📤</span>
-            </button>
-          </form>
-        </div>
-      </section>
-    
-    <script type="module" src="/src/main.js"></script>
-  </body>
 </html>

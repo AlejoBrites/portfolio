@@ -1,0 +1,49 @@
+.section {
+  padding-block: var(--section-padding);
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.projectList {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.moreWrapper {
+  margin-top: 2.75rem;
+  padding: 1.35rem 1.75rem;
+  border-radius: var(--radius-lg);
+  background: rgba(17, 24, 39, 0.55);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.moreText {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.githubProfileLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.05rem;
+  border-radius: var(--radius-md);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background: var(--accent-primary-soft);
+  border: 1px solid rgba(45, 212, 191, 0.25);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.githubProfileLink:hover {
+  background: rgba(45, 212, 191, 0.18);
+  transform: translateY(-1px);
+}

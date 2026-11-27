@@ -1,7 +1,12 @@
+# Portfolio Personal — Alejo Brites
 
-## Incializar un proyecto de Vite de manera rápida
+Portfolio profesional desarrollado con **React**, **Vite** y **TypeScript**, diseñado con una arquitectura modular basada en componentes, estilos encapsulados mediante **CSS Modules**, animaciones sutiles con **Framer Motion** e iconografía con **Lucide React**.
 
-```sh
-npm create vite@latest ./ -- --template vanilla
-```
+## Tecnologías Utilizadas
+
+- **Core:** React + TypeScript + Vite
+- **Estilos:** CSS3 moderno (Variables CSS + CSS Modules)
+- **Animaciones:** Framer Motion (con soporte para `prefers-reduced-motion`)
+- **Iconografía:** Lucide React
+- **Despliegue:** Configurado para Netlify (`netlify.toml` y `public/_redirects`)
 
