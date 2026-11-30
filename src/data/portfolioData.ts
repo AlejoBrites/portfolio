@@ -92,6 +92,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: 'JavaScript', logo: '/logos/javascript.webp' },
       { name: 'HTML5', logo: '/logos/html.webp' },
       { name: 'CSS3', logo: '/logos/css.webp' },
+      { name: 'Tailwind CSS', logo: '/logos/tailwind.svg' },
     ],
   },
   {

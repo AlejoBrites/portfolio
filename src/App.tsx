@@ -11,7 +11,10 @@ import { Technologies } from './sections/Technologies';
 export function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <a href="#contenido-principal" className="skip-link">
+      <a
+        href="#contenido-principal"
+        className="fixed -top-full left-4 z-[2000] rounded-xl bg-accent px-5 py-3 font-semibold text-text-inverse transition-[top] duration-200 focus:top-4"
+      >
         Saltar al contenido principal
       </a>
       <Navbar />
