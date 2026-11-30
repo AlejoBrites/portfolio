@@ -123,6 +123,34 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: Project[] = [
   {
+    id: 'rentar',
+    name: 'Rentar',
+    subtitle: 'Sistema Distribuido de Alquiler de Vehículos',
+    context: 'Proyecto Académico Colaborativo · Sistemas Distribuidos',
+    description:
+      'Plataforma web distribuida para la administración integral de alquiler de vehículos. Permite gestionar la flota y los clientes, consultar disponibilidad por fechas, crear o cancelar reservas validando superposiciones y revisar el historial de alquileres, articulando un API Gateway en Spring Boot con microservicios gRPC, consultas REST/GraphQL y mensajería asíncrona.',
+    highlights: [
+      'API Gateway en Spring Boot con seguridad JWT, control de roles (Admin/Cliente) y REST/GraphQL',
+      'Comunicación interna mediante gRPC (Protocol Buffers) y eventos asíncronos con RabbitMQ',
+      'Desarrollo de ABM de vehículos, lógica de alta/cancelación de reservas y autenticación',
+    ],
+    technologies: [
+      'Java',
+      'Spring Boot',
+      'Spring Security',
+      'gRPC',
+      'GraphQL',
+      'RabbitMQ',
+      'React',
+      'TypeScript',
+      'MySQL',
+      'Docker',
+    ],
+    image: '/imgs/proyectos/proyecto-rentar.jpg',
+    imageAlt: 'Proyecto Rentar - Panel de gestión de vehículos en sistema distribuido',
+    repoUrl: 'https://github.com/facudaddese/TP-SistDistribuidos-GrupoL',
+  },
+  {
     id: 'hastock',
     name: 'Hastock',
     subtitle: 'Sistema de Gestión de Stock e Inventario',
